@@ -2,15 +2,32 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Courses Online - Acesso ao Acervo Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <header>Bem-vindo ao acesso do Courses Online ao Acervo Clone</header>
-        <input type="text" id="accessCode" placeholder="Insira seu código aqui">
-        <button id="submitButton">Acessar</button>
-    </div>
+    <div class="background-animation"></div>
+    <main class="container">
+        <div class="card fade-in-up">
+            <header>
+                <h1>Acesso ao Acervo</h1>
+                <p>Courses Online - Clone</p>
+            </header>
+            <div class="input-group">
+                <input type="text" id="accessCode" placeholder=" " autocomplete="off">
+                <label for="accessCode">Insira seu código</label>
+                <div class="bar"></div>
+            </div>
+            <button id="submitButton" class="btn-neon">
+                Acessar
+            </button>
+            <div id="message" class="message"></div>
+        </div>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
